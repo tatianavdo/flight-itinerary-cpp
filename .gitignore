@@ -1,0 +1,12 @@
+# Build output
+*.exe
+*.o
+*.obj
+itinerary
+
+# Visual Studio
+.vs/
+Debug/
+Release/
+x64/
+*.vcxproj.user
